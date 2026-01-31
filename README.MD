@@ -41,8 +41,8 @@ The mod has four different control modes:
 
 The mod adds the /join_control command, which allows changing the settings without having to reboot.
 Options:
-- /join_control ADD_ALLOWED/ADD_BLOCKED mod/mod@versionConstraint: adds a mod to the section
-- /join_control REMOVE_ALLOWED/REMOVE_BLOCKED mod: removes a mod from the section
+- /join_control ADD_ALLOWED/ADD_DISALLOWED mod/mod@versionConstraint: adds a mod to the section
+- /join_control REMOVE_ALLOWED/REMOVE_DISALLOWED mod: removes a mod from the section
 - /join_control CHANGE_MODE <EXACT/MINIMUM/MAXIMUM/FILTER>: changes to the defined control mode
 - /join_control LIST <ALLOWED/DISALLOWED>: prints all mods/version ranges in the defined section
 - /join_control MATCH version (e.g. '0.1.10') range (e.g. '[0.0.20,)'): prints if a defined version is within a defined range, useful for testing

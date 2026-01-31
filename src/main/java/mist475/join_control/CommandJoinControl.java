@@ -54,8 +54,8 @@ public class CommandJoinControl extends CommandBase {
     @Override
     public String getCommandUsage(ICommandSender sender) {
         return String.format("""
-            /join_control ADD_ALLOWED/ADD_BLOCKED mod/mod@versionConstraint
-            /join_control REMOVE_ALLOWED/REMOVE_BLOCKED mod
+            /join_control ADD_ALLOWED/ADD_DISALLOWED mod/mod@versionConstraint
+            /join_control REMOVE_ALLOWED/REMOVE_DISALLOWED mod
             /join_control CHANGE_MODE %s
             /join_control LIST %s
             /join_control MATCH version (e.g. '0.1.10') range (e.g. '[0.0.20,)')
